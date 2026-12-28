@@ -1,10 +1,10 @@
 # Muted Out of Instinct
 
-[![make.fun](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0.svg)](https://make.fun/c/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0)
-[![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0/ammyxxx/makefun-monday-alarm-20261228/rank.svg)](https://make.fun/c/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0)
-[![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0/ammyxxx/makefun-monday-alarm-20261228/reward.svg)](https://make.fun/c/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0)
+[![make.fun](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0)
+[![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0/ammyxxx/makefun-monday-alarm-20261228/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0)
+[![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0/ammyxxx/makefun-monday-alarm-20261228/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0)
 
-Bounty: [https://make.fun/c/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0](https://make.fun/c/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0)
+Bounty: [https://make.fun/bounty/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0](https://make.fun/bounty/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0)
 
 ## Usage
 
