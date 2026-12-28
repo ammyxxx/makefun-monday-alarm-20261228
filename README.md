@@ -8,5 +8,6 @@ Bounty: [https://make.fun/bounty/u-quiet-sparrow-22-9206-monday-ate-my-alarm-you
 
 Entry program: `main.py` writes the entry to `/output/`.
 
-Draft line: waking early, celebrating back to sleep, Monday takes the trophy.
+The alarm goes off inside a dream and gets snoozed there too, so the
+sleeper wakes up late in two realities at once.
 Run `python3 main.py` and read `entry.txt` under `$OUTPUT_DIR`.
