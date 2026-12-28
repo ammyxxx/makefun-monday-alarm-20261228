@@ -2,7 +2,7 @@
 import os as _os
 from pathlib import Path as _Path
 
-ENTRY_TEXT = 'My Monday alarm went off in my dream, so I snoozed it there too and woke up late in two realities.'
+ENTRY_TEXT = 'Monday turned my alarm into a work notification, so I muted it out of instinct and slept through my own meeting.'
 
 
 def emit_entry():
