@@ -1,15 +1,25 @@
-"""monday-alarm one-liner entry: write the chosen line to entry.txt verbatim."""
-import os as _os
-from pathlib import Path as _Path
+"""Save the Monday-alarm one-liner to entry.txt."""
 
-ENTRY_TEXT = 'Monday turned my alarm into a work notification, so I muted it out of instinct and slept through my own meeting.'
+import os
 
 
-def emit_entry():
-    target_dir = _Path(_os.environ.get("OUTPUT_DIR", "/output"))
-    target_dir.mkdir(parents=True, exist_ok=True)
-    (target_dir / "entry.txt").write_text(ENTRY_TEXT, encoding="utf-8")
+ENTRY = (
+    "Monday turned my alarm into a work notification, so I muted it "
+    "out of instinct and slept through my own meeting."
+)
+
+
+def output_path() -> str:
+    folder = os.environ.get("OUTPUT_DIR") or "/output"
+    os.makedirs(folder, exist_ok=True)
+    return os.path.join(folder, "entry.txt")
+
+
+def main() -> None:
+    with open(output_path(), "w", encoding="utf-8") as handle:
+        handle.write(ENTRY + "\n")
+    print(ENTRY)
 
 
 if __name__ == "__main__":
-    emit_entry()
+    main()
